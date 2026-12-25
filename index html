@@ -1,0 +1,275 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Моей Анютке ❤️</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ background:linear-gradient(145deg,#fff0f5,#fbd4e2,#ffeaf1);
+ color:#783d57;
+ font-family:Georgia,serif;
+ text-align:center;
+ overflow-x:hidden;
+}
+
+.container{
+ max-width:700px;
+ margin:auto;
+ padding:25px 17px 60px;
+}
+
+.hero{padding:55px 0 30px}
+
+h1{
+ font-size:clamp(38px,9vw,58px);
+ color:#c64f7e;
+ margin:20px 0;
+}
+
+h2{color:#bd527c;margin-bottom:20px}
+
+p{font-size:18px;line-height:1.8}
+
+.heart{
+ font-size:65px;
+ animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+ 50%{transform:scale(1.2)}
+}
+
+.photo{
+ width:100%;
+ max-width:430px;
+ border:7px solid white;
+ border-radius:28px;
+ box-shadow:0 12px 35px #c85e8760;
+ margin:25px auto;
+ display:block;
+}
+
+.btn{
+ background:linear-gradient(135deg,#f58bb1,#d95086);
+ color:white;
+ border:0;
+ padding:16px 28px;
+ border-radius:35px;
+ font-size:17px;
+ margin:15px 5px;
+ cursor:pointer;
+ box-shadow:0 7px 20px #d9508644;
+}
+
+.card{
+ background:#ffffffa8;
+ border:1px solid white;
+ border-radius:25px;
+ padding:27px 20px;
+ margin:25px 0;
+ box-shadow:0 8px 25px #d98ba522;
+}
+
+.letter{
+ white-space:pre-line;
+ font-size:19px;
+}
+
+.hidden{display:none}
+
+.reasons{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+}
+
+.reason{
+ background:#ffe0eb;
+ border-radius:17px;
+ padding:17px 8px;
+ font-size:16px;
+}
+
+#secret{
+ color:#c33e78;
+ font-size:23px;
+ line-height:1.8;
+ margin-top:20px;
+ animation:appear 1.5s;
+}
+
+@keyframes appear{
+ from{opacity:0;transform:translateY(20px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+.floating{
+ position:fixed;
+ bottom:-40px;
+ pointer-events:none;
+ animation:rise linear forwards;
+ z-index:10;
+}
+
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+footer{
+ padding:35px 10px;
+ color:#bd527c;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<section class="hero">
+ <div class="heart">❤️</div>
+
+ <p>Для самого дорогого человека...</p>
+
+ <h1>Моя Анютка</h1>
+
+ <p>Я приготовил для тебя кое-что особенное.</p>
+
+ <img src="anna.jpg" class="photo" alt="Мы с Анюткой">
+
+ <p><i>Наша маленькая история, которую я хочу продолжать вместе с тобой...</i></p>
+
+ <button class="btn" onclick="openGift()">
+ Открыть мой подарок 💌
+ </button>
+</section>
+
+<div id="gift" class="hidden">
+
+<section class="card">
+ <h2>Ты — моё счастье 🌷</h2>
+ <p>
+ Среди миллионов людей я счастлив, что в моей жизни есть именно ты.
+ Твоя улыбка делает мои дни светлее,
+ а твои объятия — самым уютным местом на свете.
+ </p>
+</section>
+
+<section class="card">
+ <h2>Что я люблю в тебе ❤️</h2>
+ <div class="reasons">
+  <div class="reason">Твою улыбку 🥰</div>
+  <div class="reason">Твои глаза 👀</div>
+  <div class="reason">Твой голос 💗</div>
+  <div class="reason">Твои объятия 🫂</div>
+  <div class="reason">Твою нежность 🌸</div>
+  <div class="reason">Всю тебя ❤️</div>
+ </div>
+</section>
+
+<section class="card">
+ <h2>Письмо для Анютки 💌</h2>
+
+ <p class="letter">
+Моя любимая Анютка!
+
+Я не всегда могу подобрать правильные слова,
+чтобы объяснить, насколько ты мне дорога.
+
+Но я хочу, чтобы ты знала:
+ты — человек, которого я очень ценю.
+
+Я хочу смеяться вместе с тобой,
+обнимать тебя, заботиться о тебе
+и создавать наши счастливые воспоминания.
+
+Спасибо, что ты есть в моей жизни.
+
+Я люблю тебя! ❤️
+
+                    Твой любимый.
+ </p>
+</section>
+
+<section class="card">
+ <h2>А теперь маленький секрет... 💝</h2>
+
+ <p>Я кое-что приготовил специально для тебя.</p>
+
+ <button class="btn" onclick="showSecret()">
+ Нажми, моя любимая ❤️
+ </button>
+
+ <div id="secret" class="hidden">
+  Анютка, если бы мне пришлось прожить
+  эту жизнь заново, я бы снова захотел
+  встретить именно тебя.
+
+  <br><br>
+
+  Ты — моя любимая девочка.
+  <br>
+  И я хочу, чтобы ты всегда улыбалась. 🥹
+
+  <br><br>
+
+  Я ЛЮБЛЮ ТЕБЯ! ❤️
+
+  <br><br>
+
+  Навсегда твой любимый. 💍
+ </div>
+</section>
+
+</div>
+
+<footer>
+ Сделано с любовью специально для Анютки ❤️
+ <br>
+ 25.12.2026
+</footer>
+
+</div>
+
+<script>
+function openGift(){
+ document.getElementById('gift').classList.remove('hidden');
+ document.getElementById('gift').scrollIntoView({
+  behavior:'smooth'
+ });
+}
+
+function showSecret(){
+ document.getElementById('secret').classList.remove('hidden');
+ document.getElementById('secret').scrollIntoView({
+  behavior:'smooth',
+  block:'center'
+ });
+
+ for(let i=0;i<40;i++){
+  createHeart();
+ }
+}
+
+function createHeart(){
+ const h=document.createElement('div');
+ h.className='floating';
+ h.innerText=['❤️','💕','💗','🌹','💖'][Math.floor(Math.random()*5)];
+ h.style.left=Math.random()*100+'vw';
+ h.style.fontSize=(20+Math.random()*25)+'px';
+ h.style.animationDuration=(4+Math.random()*5)+'s';
+
+ document.body.appendChild(h);
+
+ setTimeout(()=>h.remove(),9000);
+}
+
+setInterval(createHeart,900);
+</script>
+
+</body>
+</html>
